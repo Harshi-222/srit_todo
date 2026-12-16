@@ -1,0 +1,92 @@
+
+{% extends 'core/base.html' %}
+
+{% block title %}Home | Lost & Found Portal{% endblock %}
+
+{% block content %}
+
+<!-- HERO SECTION -->
+
+<section class="hero">
+
+    <div class="hero-tag">
+        ✨ Bringing Lost Belongings Home
+    </div>
+
+    <h1>Lost and Found</h1>
+
+    <h2>Reunite Lost Items with Their Owners</h2>
+
+    <p>
+        A secure platform to report and locate lost or found items.
+        Connect with others in your community to reunite belongings
+        with their rightful owners.
+    </p>
+
+    <div class="buttons">
+
+        <a href="{% url 'browse' %}" class="btn blue">
+            🔎 Browse Items
+        </a>
+
+        <a href="{% url 'post_item' %}" class="btn green">
+            ✚ Post Item
+        </a>
+
+        <a href="{% url 'contact' %}" class="btn dark">
+            💬 Contact Us
+        </a>
+
+    </div>
+
+</section>
+
+
+<!-- FEATURE CARDS -->
+
+<section class="cards">
+
+    <div class="card lost">
+
+        <div class="circle red">🔍</div>
+
+        <h3>Report Lost Items</h3>
+
+        <p>
+            Quickly post details about items you've lost
+            with location, date and contact information.
+        </p>
+
+    </div>
+
+
+    <div class="card found">
+
+        <div class="circle green-circle">🎁</div>
+
+        <h3>Post Found Items</h3>
+
+        <p>
+            Help return found items to their owners
+            by posting details and photos.
+        </p>
+
+    </div>
+
+
+    <div class="card search">
+
+        <div class="circle blue-circle">🤝</div>
+
+        <h3>Search & Connect</h3>
+
+        <p>
+            Search by category, location or description
+            and connect directly with item posters.
+        </p>
+
+    </div>
+
+</section>
+
+{% endblock %}

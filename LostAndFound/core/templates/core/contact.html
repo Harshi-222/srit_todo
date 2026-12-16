@@ -1,0 +1,25 @@
+{% extends 'core/base.html' %}
+
+{% block content %}
+
+<div class="form-container">
+
+    <h1>Contact Us</h1>
+
+    <p>Send us your questions or feedback.</p>
+
+    <form method="POST">
+
+        {% csrf_token %}
+
+        {{ form.as_p }}
+
+        <button type="submit">
+            Send Message
+        </button>
+
+    </form>
+
+</div>
+
+{% endblock %}
