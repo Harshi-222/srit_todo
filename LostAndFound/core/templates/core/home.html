@@ -1,91 +1,212 @@
 
 {% extends 'core/base.html' %}
+{% load static %}
 
 {% block title %}Home | Lost & Found Portal{% endblock %}
 
 {% block content %}
 
 <!-- HERO SECTION -->
-
 <section class="hero">
 
     <div class="hero-tag">
         ✨ Bringing Lost Belongings Home
     </div>
 
-    <h1>Lost and Found</h1>
+    <h1>
+        Lost Something?
+        <span>Find It Here!</span>
+    </h1>
 
-    <h2>Reunite Lost Items with Their Owners</h2>
+    <h2>Reunite Lost Items with Their Owners ❤️</h2>
 
     <p>
-        A secure platform to report and locate lost or found items.
-        Connect with others in your community to reunite belongings
-        with their rightful owners.
+        Every lost item has a story. Every found item brings hope.
+        Join our community and help belongings find their way home.
     </p>
 
     <div class="buttons">
-
         <a href="{% url 'browse' %}" class="btn blue">
-            🔎 Browse Items
+            🔎 Browse Items →
         </a>
 
         <a href="{% url 'post_item' %}" class="btn green">
-            ✚ Post Item
+            ✚ Report an Item
         </a>
 
         <a href="{% url 'contact' %}" class="btn dark">
             💬 Contact Us
         </a>
+    </div>
+
+    <!-- FLOATING ICONS -->
+    <div class="hero-decoration">
+        <div class="floating-icon icon-one">🎒</div>
+        <div class="floating-icon icon-two">🔑</div>
+        <div class="floating-icon icon-three">📱</div>
+        <div class="floating-icon icon-four">👛</div>
+        <div class="floating-icon icon-five">⌚</div>
+    </div>
+
+    <div class="scroll-indicator">
+        <span>↓</span>
+        Explore More
+    </div>
+
+</section>
+
+
+<!-- FEATURES SECTION -->
+<section class="features-section">
+
+    <div class="section-heading">
+        <span>WHAT WE DO</span>
+        <h2>Making Lost Things Found Again</h2>
+        <p>Simple steps. Helpful people. Happy reunions.</p>
+    </div>
+
+    <div class="cards">
+
+        <div class="card lost">
+
+            <div class="circle red">🔍</div>
+
+            <h3>Report Lost Items</h3>
+
+            <p>
+                Lost your belongings? Share the item details,
+                location and date to help others identify it.
+            </p>
+
+            <a href="{% url 'post_item' %}">Report Now →</a>
+
+        </div>
+
+
+        <div class="card found">
+
+            <div class="circle green-circle">🎁</div>
+
+            <h3>Post Found Items</h3>
+
+            <p>
+                Found something? Upload its details and help
+                its rightful owner get it back.
+            </p>
+
+            <a href="{% url 'post_item' %}">Post Found Item →</a>
+
+        </div>
+
+
+        <div class="card search">
+
+            <div class="circle blue-circle">🤝</div>
+
+            <h3>Search & Connect</h3>
+
+            <p>
+                Explore reported items and connect with
+                people to make successful reunions.
+            </p>
+
+            <a href="{% url 'browse' %}">Explore Items →</a>
+
+        </div>
 
     </div>
 
 </section>
 
 
-<!-- FEATURE CARDS -->
+<!-- HOW IT WORKS -->
+<section class="how-section">
 
-<section class="cards">
+    <div class="section-heading">
+        <span>THREE EASY STEPS</span>
+        <h2>How It Works</h2>
+        <p>Getting your belongings back is simple.</p>
+    </div>
 
-    <div class="card lost">
+    <div class="steps">
 
-        <div class="circle red">🔍</div>
+        <div class="step">
+            <div class="step-number">01</div>
+            <div class="step-icon">📝</div>
+            <h3>Report</h3>
+            <p>Post details about your lost or found item.</p>
+        </div>
 
-        <h3>Report Lost Items</h3>
+        <div class="step">
+            <div class="step-number">02</div>
+            <div class="step-icon">🔎</div>
+            <h3>Discover</h3>
+            <p>Browse available items and identify matches.</p>
+        </div>
 
-        <p>
-            Quickly post details about items you've lost
-            with location, date and contact information.
-        </p>
+        <div class="step">
+            <div class="step-number">03</div>
+            <div class="step-icon">💖</div>
+            <h3>Reunite</h3>
+            <p>Connect with the owner and return the item.</p>
+        </div>
 
     </div>
 
+</section>
 
-    <div class="card found">
 
-        <div class="circle green-circle">🎁</div>
+<!-- WHY CHOOSE US -->
+<section class="why-section">
 
-        <h3>Post Found Items</h3>
+    <div class="why-content">
 
-        <p>
-            Help return found items to their owners
-            by posting details and photos.
-        </p>
+        <div class="why-image">
+            <div class="big-emoji">🎒</div>
+            <div class="small-emoji">💜</div>
+        </div>
+
+        <div class="why-text">
+
+            <span class="mini-heading">OUR PURPOSE</span>
+
+            <h2>Every Belonging Deserves a Way Back Home!</h2>
+
+            <p>
+                Our Lost and Found Portal makes it easier for people
+                to report missing belongings and help others return
+                the things they have found.
+            </p>
+
+            <div class="why-points">
+                <p>✓ Easy item reporting</p>
+                <p>✓ Simple item browsing</p>
+                <p>✓ Community support</p>
+                <p>✓ Helping people reconnect</p>
+            </div>
+
+        </div>
 
     </div>
 
+</section>
 
-    <div class="card search">
 
-        <div class="circle blue-circle">🤝</div>
+<!-- CALL TO ACTION -->
+<section class="cta-section">
 
-        <h3>Search & Connect</h3>
+    <div class="cta-icon">💜</div>
 
-        <p>
-            Search by category, location or description
-            and connect directly with item posters.
-        </p>
+    <h2>Be Someone's Reason to Smile!</h2>
 
-    </div>
+    <p>
+        Your small action can make a big difference.
+        Help someone find what they thought was lost forever.
+    </p>
+
+    <a href="{% url 'post_item' %}" class="btn cta-btn">
+        Get Started Today →
+    </a>
 
 </section>
 
