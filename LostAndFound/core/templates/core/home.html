@@ -1,213 +1,129 @@
-
 {% extends 'core/base.html' %}
-{% load static %}
 
-{% block title %}Home | Lost & Found Portal{% endblock %}
+{% block title %}Home | Lost &amp; Found Portal{% endblock %}
 
 {% block content %}
-
-<!-- HERO SECTION -->
 <section class="hero">
-
-    <div class="hero-tag">
-        ✨ Bringing Lost Belongings Home
+    <div class="hero-copy">
+        <span class="hero-kicker">A little kindness goes a long way</span>
+        <h1>Lost Something?<span>Let's Find It <em>Together!</em></span></h1>
+        <p>Every lost item deserves a way back home. <span aria-hidden="true">♥</span></p>
+        <div class="hero-actions">
+            <a href="{% url 'browse' %}" class="btn btn-browse"><span aria-hidden="true">⌕</span> Browse Lost &amp; Found Items <span aria-hidden="true">→</span></a>
+            <a href="{% url 'post_item' %}" class="btn btn-lost"><span aria-hidden="true">＋</span> Report Lost Item</a>
+            <a href="{% url 'post_item' %}" class="btn btn-found"><span aria-hidden="true">✿</span> Report Found Item</a>
+        </div>
     </div>
 
-    <h1>
-        Lost Something?
-        <span>Find It Here!</span>
-    </h1>
-
-    <h2>Reunite Lost Items with Their Owners ❤️</h2>
-
-    <p>
-        Every lost item has a story. Every found item brings hope.
-        Join our community and help belongings find their way home.
-    </p>
-
-    <div class="buttons">
-        <a href="{% url 'browse' %}" class="btn blue">
-            🔎 Browse Items →
-        </a>
-
-        <a href="{% url 'post_item' %}" class="btn green">
-            ✚ Report an Item
-        </a>
-
-        <a href="{% url 'contact' %}" class="btn dark">
-            💬 Contact Us
-        </a>
+    <div class="hero-art" aria-hidden="true">
+        <div class="art-glow"></div>
+        <span class="sparkle sparkle-one">✦</span>
+        <span class="sparkle sparkle-two">♡</span>
+        <span class="sparkle sparkle-three">✧</span>
+        <div class="item-float item-phone"><span>▮</span></div>
+        <div class="item-float item-keys"><span>🔑</span></div>
+        <div class="item-float item-wallet"><span>👛</span></div>
+        <div class="item-float item-watch"><span>⌚</span></div>
+        <div class="hero-backpack">
+            <span class="pack-handle"></span>
+            <span class="pack-strap pack-strap-left"></span>
+            <span class="pack-strap pack-strap-right"></span>
+            <span class="pack-pocket"></span>
+            <span class="pack-heart">♥</span>
+            <span class="pack-tag">Lost<br>&amp; Found</span>
+        </div>
+        <div class="magnifier">
+            <span class="magnifier-glass"></span>
+            <span class="magnifier-handle"></span>
+        </div>
+        <span class="hero-leaf leaf-one">❧</span>
+        <span class="hero-leaf leaf-two">❧</span>
     </div>
 
-    <!-- FLOATING ICONS -->
-    <div class="hero-decoration">
-        <div class="floating-icon icon-one">🎒</div>
-        <div class="floating-icon icon-two">🔑</div>
-        <div class="floating-icon icon-three">📱</div>
-        <div class="floating-icon icon-four">👛</div>
-        <div class="floating-icon icon-five">⌚</div>
-    </div>
-
-    <div class="scroll-indicator">
-        <span>↓</span>
-        Explore More
-    </div>
-
+    <a class="scroll-indicator" href="#what-we-do"><span aria-hidden="true">↓</span> Explore More</a>
 </section>
 
-
-<!-- FEATURES SECTION -->
-<section class="features-section">
-
+<section class="features-section" id="what-we-do">
     <div class="section-heading">
-        <span>WHAT WE DO</span>
+        <span class="section-label">WHAT WE DO</span>
         <h2>Making Lost Things Found Again</h2>
         <p>Simple steps. Helpful people. Happy reunions.</p>
     </div>
 
-    <div class="cards">
-
-        <div class="card lost">
-
-            <div class="circle red">🔍</div>
-
+    <div class="feature-grid">
+        <article class="feature-card feature-lost">
+            <div class="feature-icon">⌕</div>
             <h3>Report Lost Items</h3>
-
-            <p>
-                Lost your belongings? Share the item details,
-                location and date to help others identify it.
-            </p>
-
-            <a href="{% url 'post_item' %}">Report Now →</a>
-
-        </div>
-
-
-        <div class="card found">
-
-            <div class="circle green-circle">🎁</div>
-
-            <h3>Post Found Items</h3>
-
-            <p>
-                Found something? Upload its details and help
-                its rightful owner get it back.
-            </p>
-
-            <a href="{% url 'post_item' %}">Post Found Item →</a>
-
-        </div>
-
-
-        <div class="card search">
-
-            <div class="circle blue-circle">🤝</div>
-
-            <h3>Search & Connect</h3>
-
-            <p>
-                Explore reported items and connect with
-                people to make successful reunions.
-            </p>
-
-            <a href="{% url 'browse' %}">Explore Items →</a>
-
-        </div>
-
+            <p>Lost your belongings?<br>Share the details.</p>
+            <a href="{% url 'post_item' %}">Report Now <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="feature-card feature-found">
+            <div class="feature-icon">♔</div>
+            <h3>Report Found Items</h3>
+            <p>Found something?<br>Help its owner.</p>
+            <a href="{% url 'post_item' %}">Post Found Item <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="feature-card feature-search">
+            <div class="feature-icon">♧</div>
+            <h3>Search Items</h3>
+            <p>Find matching items<br>easily.</p>
+            <a href="{% url 'browse' %}">Explore Items <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="feature-card feature-connect">
+            <div class="feature-icon">⇄</div>
+            <h3>Connect with Owners</h3>
+            <p>Bring people<br>together.</p>
+            <a href="{% url 'contact' %}">Get in Touch <span aria-hidden="true">→</span></a>
+        </article>
+        <article class="feature-card feature-reunions">
+            <div class="feature-icon">♜</div>
+            <h3>Successful Reunions</h3>
+            <p>Because every reunion<br>matters.</p>
+            <a href="{% url 'browse' %}">Be a Part <span aria-hidden="true">→</span></a>
+        </article>
     </div>
-
 </section>
 
-
-<!-- HOW IT WORKS -->
-<section class="how-section">
-
-    <div class="section-heading">
-        <span>THREE EASY STEPS</span>
+<section class="how-section" id="how-it-works">
+    <div class="how-intro">
+        <span class="section-label">THREE EASY STEPS</span>
         <h2>How It Works</h2>
         <p>Getting your belongings back is simple.</p>
+        <span class="how-heart" aria-hidden="true">♡</span>
     </div>
-
     <div class="steps">
-
-        <div class="step">
-            <div class="step-number">01</div>
-            <div class="step-icon">📝</div>
+        <article class="step">
+            <span class="step-number">01</span>
+            <span class="step-icon" aria-hidden="true">▤</span>
             <h3>Report</h3>
             <p>Post details about your lost or found item.</p>
-        </div>
-
-        <div class="step">
-            <div class="step-number">02</div>
-            <div class="step-icon">🔎</div>
+        </article>
+        <article class="step">
+            <span class="step-number">02</span>
+            <span class="step-icon" aria-hidden="true">⌕</span>
             <h3>Discover</h3>
             <p>Browse available items and identify matches.</p>
-        </div>
-
-        <div class="step">
-            <div class="step-number">03</div>
-            <div class="step-icon">💖</div>
+        </article>
+        <article class="step">
+            <span class="step-number">03</span>
+            <span class="step-icon step-heart" aria-hidden="true">♥</span>
             <h3>Reunite</h3>
             <p>Connect with the owner and return the item.</p>
-        </div>
-
+        </article>
     </div>
-
 </section>
 
-
-<!-- WHY CHOOSE US -->
-<section class="why-section">
-
-    <div class="why-content">
-
-        <div class="why-image">
-            <div class="big-emoji">🎒</div>
-            <div class="small-emoji">💜</div>
-        </div>
-
-        <div class="why-text">
-
-            <span class="mini-heading">OUR PURPOSE</span>
-
-            <h2>Every Belonging Deserves a Way Back Home!</h2>
-
-            <p>
-                Our Lost and Found Portal makes it easier for people
-                to report missing belongings and help others return
-                the things they have found.
-            </p>
-
-            <div class="why-points">
-                <p>✓ Easy item reporting</p>
-                <p>✓ Simple item browsing</p>
-                <p>✓ Community support</p>
-                <p>✓ Helping people reconnect</p>
-            </div>
-
-        </div>
-
-    </div>
-
-</section>
-
-
-<!-- CALL TO ACTION -->
 <section class="cta-section">
-
-    <div class="cta-icon">💜</div>
-
-    <h2>Be Someone's Reason to Smile!</h2>
-
-    <p>
-        Your small action can make a big difference.
-        Help someone find what they thought was lost forever.
-    </p>
-
-    <a href="{% url 'post_item' %}" class="btn cta-btn">
-        Get Started Today →
-    </a>
-
+    <div class="cta-copy">
+        <h2>Be Someone's Reason to Smile! <span aria-hidden="true">♥</span></h2>
+        <p>Your small action can make a big difference.</p>
+    </div>
+    <a href="{% url 'post_item' %}" class="btn cta-btn">Get Started Today <span aria-hidden="true">→</span></a>
+    <div class="cta-scene" aria-hidden="true">
+        <span class="cta-person person-left">♟</span>
+        <span class="cta-bag">🎒</span>
+        <span class="cta-person person-right">♟</span>
+        <span class="cta-spark">♡</span>
+    </div>
 </section>
-
 {% endblock %}
